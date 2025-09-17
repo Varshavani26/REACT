@@ -1,0 +1,14 @@
+#buttonu
+{
+    color: aqua;
+    /* margin-left: 10px; */
+    align-items: start;
+    justify-items: left;
+    /* margin-left: 2px; */
+    /* justify-content: flex-start; */
+    position:  absolute; 
+    left: 10px;
+    background: brown;
+
+
+}

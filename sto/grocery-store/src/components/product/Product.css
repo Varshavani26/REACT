@@ -1,0 +1,15 @@
+.buy-button
+{
+    background-color: blueviolet;
+    color : wheat;
+
+}
+.product
+{
+    border: 1px solid;
+    padding : 1 rem;
+    border-radius: 5px;
+    width: calc(33.33% - 2 rem);
+    box-sizing : border-box;
+
+}
